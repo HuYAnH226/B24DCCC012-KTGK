@@ -1,4 +1,4 @@
-﻿export default [
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -47,6 +47,77 @@
 		name: 'Todo List',
 		component: './TodoList',
 		icon: 'ArrowsAltOutlined',
+	},
+	{
+		path: '/oantuti',
+		name: 'Oẳn Tù Tì',
+		component: './RockPaperScissors',
+		icon: 'ArrowsAltOutlined',
+	},
+	{
+		name: 'Quản lý Đặt Lịch',
+		path: '/dat-lich',
+		icon: 'CalendarOutlined',
+		routes: [
+			{
+				name: 'Nhân viên',
+				path: 'nhan-vien',
+				component: './DatLich/NhanVien',
+			},
+			{
+				name: 'Dịch vụ',
+				path: 'dich-vu',
+				component: './DatLich/DichVu',
+			},
+			{
+				name: 'Lịch hẹn',
+				path: 'lich-hen',
+				component: './DatLich/LichHen',
+			},
+			{
+				name: 'Đánh giá',
+				path: 'danh-gia',
+				component: './DatLich/DanhGia',
+			},
+			{
+				name: 'Thống kê',
+				path: 'thong-ke',
+				component: './DatLich/ThongKe',
+			},
+		],
+	},
+
+	{
+		name: 'Quản lý Văn Bằng',
+		path: '/van-bang',
+		icon: 'SafetyCertificateOutlined',
+		routes: [
+			{
+				name: 'Sổ văn bằng',
+				path: 'so-van-bang',
+				component: './VanBang/SoVanBang',
+			},
+			{
+				name: 'Quyết định tốt nghiệp',
+				path: 'quyet-dinh-tot-nghiep',
+				component: './VanBang/QuyetDinhTotNghiep',
+			},
+			{
+				name: 'Cấu hình biểu mẫu',
+				path: 'cau-hinh-bieu-mau',
+				component: './VanBang/CauHinhBieuMau',
+			},
+			{
+				name: 'Thông tin văn bằng',
+				path: 'thong-tin-van-bang',
+				component: './VanBang/ThongTinVanBang',
+			},
+			{
+				name: 'Tra cứu văn bằng',
+				path: 'tra-cuu-van-bang',
+				component: './VanBang/TraCuuVanBang',
+			},
+		],
 	},
 
 	// DANH MUC HE THONG
