@@ -120,6 +120,34 @@ export default [
 		],
 	},
 
+	{
+		name: 'Quản lý Câu lạc bộ',
+		path: '/cau-lac-bo',
+		icon: 'TeamOutlined',
+		routes: [
+			{
+				name: 'Danh sách CLB',
+				path: 'danh-sach',
+				component: './CauLacBo/DanhSachCLB',
+			},
+			{
+				name: 'Đơn đăng ký thành viên',
+				path: 'dang-ky',
+				component: './CauLacBo/DangKyThanhVien',
+			},
+			{
+				name: 'Thành viên CLB',
+				path: 'thanh-vien',
+				component: './CauLacBo/ThanhVienCLB',
+			},
+			{
+				name: 'Báo cáo & Thống kê',
+				path: 'thong-ke',
+				component: './CauLacBo/ThongKe',
+			},
+		],
+	},
+
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
