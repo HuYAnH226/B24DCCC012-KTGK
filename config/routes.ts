@@ -185,6 +185,38 @@ export default [
 		hideInMenu: true,
 	},
 	{
+		name: 'Lap Ke Hoach Du Lich',
+		path: '/du-lich',
+		icon: 'CompassOutlined',
+		routes: [
+			{
+				name: 'Kham pha diem den',
+				path: 'kham-pha',
+				component: './DuLich/TrangChu',
+			},
+			{
+				name: 'Lich trinh cua toi',
+				path: 'lich-trinh',
+				component: './DuLich/LichTrinh',
+			},
+			{
+				name: 'Ngan sach',
+				path: 'ngan-sach',
+				component: './DuLich/NganSach',
+			},
+			{
+				name: 'Quan ly diem den',
+				path: 'admin-diem-den',
+				component: './DuLich/Admin/DiemDen',
+			},
+			{
+				name: 'Thong ke',
+				path: 'admin-thong-ke',
+				component: './DuLich/Admin/ThongKe',
+			},
+		],
+	},
+	{
 		path: '/',
 	},
 	{
