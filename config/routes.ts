@@ -216,6 +216,20 @@ export default [
 			},
 		],
 	},
+
+	{
+		name: 'Quản lý Khóa Học',
+		path: '/khoa-hoc',
+		icon: 'ReadOutlined',
+		routes: [
+			{
+				name: 'Danh sách khóa học',
+				path: 'danh-sach',
+				component: './KhoaHoc/DanhSachKhoaHoc',
+			},
+		],
+	},
+
 	{
 		path: '/',
 	},
